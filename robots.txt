@@ -1,3 +1,7 @@
+# NOTE: Google reads robots.txt only from the ROOT of a host
+# (https://mohammadreza-atlas.github.io/robots.txt). On a project site such as /portfolio/
+# this file is ignored by crawlers; it becomes effective once the site is served from
+# the root (repository named mohammadreza-atlas.github.io) or a custom domain.
 User-agent: *
 Allow: /
 

@@ -1,11 +1,11 @@
 /* Translations specific to: blog */
 var PAGE_I18N = {
  "fa": {
-  "seo.title": "وبلاگ | راهنمای طراحی سایت و سئو | محمدرضا سلطانی",
-  "seo.description": "یادداشت‌های کاربردی درباره سفارش طراحی سایت، امکانات یک وب‌سایت حرفه‌ای و اصول پایه سئو از محمدرضا سلطانی."
+  "seo.title": "وبلاگ طراحی سایت و سئو | محمدرضا سلطانی",
+  "seo.description": "راهنمای کاربردی سفارش طراحی سایت، هزینه طراحی سایت ۱۴۰۵، سئو محلی و اتوماسیون با Python برای کسب‌وکارهای سراسر ایران."
  },
  "en": {
-  "seo.title": "Blog | Web Design & SEO Notes | Mohammadreza Soltani",
-  "seo.description": "Practical notes on ordering a website, essential website features and SEO basics by Mohammadreza Soltani."
+  "seo.title": "Blog: Web Design & SEO Guides | Mohammadreza Soltani",
+  "seo.description": "Practical guides on ordering a website, website cost, local SEO and Python automation for businesses across Iran."
  }
 };
